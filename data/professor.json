@@ -1,0 +1,55 @@
+{
+  "name": "Junho Jeong (정준호)",
+  "role": "Professor",
+  "bio": "Jeong received the B.S. degree from the Department of Computer Science and Engineering, Dongguk University, Seoul, Korea, in 2007, and M.S. and Ph.D. degrees from the Department of Computer Science and Engineering, Dongguk University, Seoul, Korea in 2009 and 2015, respectively. He was a research professor of Electronic Commerce Institute, Dongguk University, Gyeongju, Korea, from 2015–2019. And he was a research professor of Department of Computer Science and Engineering, Dongguk University, Seoul, Korea until 2019 Aug. And he was an assistant professor of the Department of Computer Science and Engineering, Kongju National University, Cheonan, Korea from 2019~2021. Currently, he is an assistant professor of the Department of Computer Science and Engineering, Dongguk University, Seoul, Korea.",
+  "office": "New Engineering Building 10136",
+  "email": "yanyenli@dongguk.edu",
+  "phone": "+82-2-2290-1429",
+  "image": "assets/images/professor/junho-jeong.jpg",
+  "education": [
+    {
+      "period": "2015",
+      "title": "Ph.D. in Computer Science and Engineering",
+      "description": "Dongguk University, Seoul, Korea"
+    },
+    {
+      "period": "2009",
+      "title": "M.S. in Computer Science and Engineering",
+      "description": "Dongguk University, Seoul, Korea"
+    },
+    {
+      "period": "2007",
+      "title": "B.S. in Computer Science and Engineering",
+      "description": "Dongguk University, Seoul, Korea"
+    }
+  ],
+  "experience": [
+    {
+      "period": "2021 ~ Present",
+      "title": "Assistant Professor",
+      "description": "Dept. of Computer Science and Engineering, Dongguk University, Seoul"
+    },
+    {
+      "period": "2019 ~ 2021",
+      "title": "Assistant Professor",
+      "description": "Dept. of Computer Science and Engineering, Kongju National University, Cheonan"
+    },
+    {
+      "period": "2019 ~ 2019.08",
+      "title": "Research Professor",
+      "description": "Dept. of Computer Science and Engineering, Dongguk University, Seoul"
+    },
+    {
+      "period": "2015 ~ 2019",
+      "title": "Research Professor",
+      "description": "Electronic Commerce Institute, Dongguk University, Gyeongju"
+    }
+  ],
+  "researchAreas": [
+    "Computer Security",
+    "Privacy Preserving",
+    "Distributed System",
+    "Network Security",
+    "Secure Software"
+  ]
+}

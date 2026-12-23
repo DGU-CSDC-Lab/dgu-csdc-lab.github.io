@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSDC Lab</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
+  <link rel="preload" href="data/site.json" as="fetch" crossorigin>
+  <link rel="preload" href="data/news.json" as="fetch" crossorigin>
+  <link rel="preload" href="data/awards.json" as="fetch" crossorigin>
+  <link rel="preload" href="data/activities.json" as="fetch" crossorigin>
+  <script async src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13"></script>
+  <script defer src="assets/js/site.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.9/dist/cdn.min.js"></script>
+</head>
+<body x-data="lab" data-page="index" data-sets="news awards activities">
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <div id="site-header"></div>
+  <main id="main">
+    <noscript><p class="wrap status">이 사이트의 콘텐츠를 보려면 JavaScript를 활성화해 주세요.</p></noscript>
+    <p class="wrap status" x-show="loading" role="status">콘텐츠를 불러오는 중입니다.</p>
+    <p class="wrap status" x-cloak x-show="error" role="alert" x-text="error"></p>
+    <template x-if="site && page && !loading && !error">
+      <div>
+<section class="hero">
+  <template x-if="site.images?.home">
+    <figure class="hero-media"><img :src="site.images.home.src" :alt="site.images.home.alt" width="1280" height="383" fetchpriority="high"></figure>
+  </template>
+  <div class="wrap hero-layout">
+    <p class="eyebrow" x-text="site.home.affiliation"></p>
+    <h1 x-text="site.home.title"></h1>
+    <p class="hero-full-name" x-text="site.name"></p>
+    <p class="hero-intro" x-text="site.home.slogan"></p>
+    <div class="flex flex-wrap gap-3">
+      <a class="button transition duration-150 primary" href="research.html">View Research <span aria-hidden="true">→</span></a>
+      <a class="button transition duration-150 secondary" href="contact.html">Join Us</a>
+    </div>
+  </div>
+</section>
+<section class="wrap section">
+  <h2 class="home-section-title">Core Research Areas</h2>
+  <div class="field-grid">
+    <template x-for="field in site.fields" :key="field.title">
+      <article class="card field-card">
+        <span class="field-icon" aria-hidden="true" x-html="icons[field.icon] || ''"></span>
+        <div><h3 x-text="field.title"></h3><p x-show="field.description" x-text="field.description"></p></div>
+      </article>
+    </template>
+  </div>
+</section>
+<div class="feed-section">
+  <div class="wrap section feed-grid">
+    <section x-data="{ get shortNews() { return this.recent(this.records.news.filter(item => item.category !== 'Award'), 4); } }">
+      <div class="home-section-heading">
+        <h2>Recent News</h2>
+        <a href="news.html">All News <span aria-hidden="true">→</span></a>
+      </div>
+      <ul id="home-news" class="feed">
+        <template x-for="(item, index) in shortNews" :key="index">
+          <li><time :datetime="item.date" x-text="item.date"></time><div>
+            <span class="tag" x-text="item.category"></span>
+            <template x-if="item.href"><h3><a :href="item.href" x-text="item.title"></a></h3></template>
+            <template x-if="!item.href"><h3 x-text="item.title"></h3></template>
+            <p x-show="item.description" x-text="item.description"></p>
+          </div></li>
+        </template>
+      </ul>
+      <p x-show="!shortNews.length">등록된 소식이 없습니다.</p>
+    </section>
+    <section>
+      <h2>Selected Awards</h2>
+      <ul class="feed award-list">
+        <template x-for="(item, index) in recent(records.awards, 3)" :key="index">
+          <li>
+            <time :datetime="item.date" x-text="item.date"></time>
+            <div><h3 x-text="item.title"></h3><p x-text="item.event"></p><p x-text="item.work"></p></div>
+          </li>
+        </template>
+      </ul>
+      <p x-show="!records.awards.length">등록된 수상 내역이 없습니다.</p>
+    </section>
+  </div>
+</div>
+<section class="wrap section" x-show="labSnapshots.length">
+  <div class="home-section-heading home-section-title">
+    <h2>Lab Snapshot</h2>
+    <a href="activities.html">All Activities <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="snapshot-grid">
+    <template x-for="(activity, index) in labSnapshots" :key="index">
+      <figure class="snapshot">
+        <div class="snapshot-media"><img :src="activity.image" :alt="activity.alt || activity.title" @error="fallbackImage($event)" loading="lazy"></div>
+        <figcaption x-text="activity.title"></figcaption>
+      </figure>
+    </template>
+  </div>
+</section>
+<section class="recruitment">
+  <div class="wrap section recruitment-layout">
+    <div>
+      <h2>Open Positions</h2>
+      <p class="recruitment-summary" x-text="site.home.recruitment"></p>
+      <div class="recruitment-actions">
+        <a class="button transition duration-150 primary" href="contact.html">Join Us <span aria-hidden="true">→</span></a>
+        <a :href="'mailto:' + site.contact.email" x-text="site.contact.email"></a>
+      </div>
+    </div>
+    <dl class="recruitment-facts">
+      <div>
+        <dt>모집 대상</dt>
+        <dd><ul class="chips">
+          <template x-for="position in site.home.positions || ['석사과정', '박사과정', '학부연구생']" :key="position"><li x-text="position"></li></template>
+        </ul></dd>
+      </div>
+      <div>
+        <dt>연구 분야</dt>
+        <dd><ul class="chips">
+          <template x-for="field in site.fields" :key="field.title"><li x-text="field.title"></li></template>
+        </ul></dd>
+      </div>
+      <div><dt>지원 방법</dt><dd x-text="site.contact.application"></dd></div>
+      <div><dt>연구실 위치</dt><dd x-text="site.contact.room"></dd></div>
+    </dl>
+  </div>
+</section>
+      </div>
+    </template>
+  </main>
+  <div id="site-footer"></div>
+</body>
+</html>

@@ -1,0 +1,79 @@
+[
+  {
+    "date": "2025-11",
+    "title": "우수논문상 수상",
+    "event": "한국지능시스템학회 추계학술대회",
+    "authors": "이형석, 김예원, 왕인내, 정준호",
+    "work": "다중 센서 데이터 기반 K-Means 동적 임계값과 Isolation Forest를 활용한 스마트홈 생활 패턴 이상 탐지"
+  },
+  {
+    "date": "2025-11",
+    "title": "Best Presentation Award",
+    "event": "The 26th International Symposium on Advanced Intelligent Systems (ISIS 2025)",
+    "authors": "Haneum Lee, In-Nea Wang and Junho Jeong",
+    "work": "Error-Type Analysis for Fall Detection in Multi-Person Environments"
+  },
+  {
+    "date": "2025-05",
+    "title": "우수발표상 수상",
+    "event": "한국게임학회 춘계학술발표대회",
+    "authors": "이재웅, 박규현, 정준호, 이영숙",
+    "work": "웹 기반 생성형 AI 활용을 위한 캐릭터 동작 분류 연구: 스크롤 방식 2D 액션 슈팅 게임의 코어 메카닉 기반 인터랙션 이미지 생성을 중심으로"
+  },
+  {
+    "date": "2024-06",
+    "title": "우수발표상 & 최우수발표상 수상",
+    "event": "한국스마트치안학회",
+    "authors": "서영해, 김봉준, 박지민, 정준호",
+    "work": "세분화를 이용한 하향식 자세 추정 기반 낙상 탐지 성능 향상 연구"
+  },
+  {
+    "date": "2024-06",
+    "title": "우수발표상 & 최우수발표상 수상",
+    "event": "한국스마트치안학회",
+    "authors": "임준영, 김봉준, 서은정, 정준호",
+    "work": "드론 영상에서 속성 정보 필터링을 통한 사람 재식별 성능 향상 연구"
+  },
+  {
+    "date": "2024-04",
+    "title": "우수논문상 수상",
+    "event": "한국지능시스템학회 춘계학술대회",
+    "authors": "이운비, 서상현, 정준호",
+    "work": "CCBUNet3+: 개선된 주의집중 메커니즘과 통합된 다중 스케일 특징을 활용한 뇌종양 분할"
+  },
+  {
+    "date": "2024-04",
+    "title": "우수논문상 수상",
+    "event": "한국지능시스템학회 춘계학술대회",
+    "authors": "박지민, 김봉준, 서영해, 정준호",
+    "work": "스켈레톤 기반 낙상 탐지 모델 성능 개선을 위한 합성 데이터 연구"
+  },
+  {
+    "date": "2023-12",
+    "title": "Best Presentation Award",
+    "event": "The 24th International Symposium on Advanced Intelligent Systems (ISIS 2023)",
+    "authors": "Sunkyu Kim, Bongjun Kim, and Junho Jeong",
+    "work": "Attribute-guided person re-identification method robust to low-resolution drone footage"
+  },
+  {
+    "date": "2022-11",
+    "title": "우수논문발표상 수상",
+    "event": "한국멀티미디어학회",
+    "authors": "김선규, 김봉준, 정준호",
+    "work": "드론 영상 촬영 고도에 따른 인물 재식별을 위한 게임엔진 기반 데이터셋 생성 연구"
+  },
+  {
+    "date": "2022-06",
+    "title": "우수논문발표상 수상",
+    "event": "한국스마트치안학회",
+    "authors": "이승헌, 김봉준, 정준호",
+    "work": "정치적 온라인 커뮤니티 댓글 기반 비정치적 온라인 커뮤니티 정치성향 분석"
+  },
+  {
+    "date": "2021-12",
+    "title": "대상 (1st prize) / 최우수상 (2nd prize)",
+    "event": "스마트 치안 데이터 활용 및 응용서비스 공모전",
+    "authors": "김봉준, 김선규, 최연우",
+    "work": "스마트 치안 아이디어 제안 분야 대상 / 데이터셋 활용 응용 서비스 개발 분야 최우수상"
+  }
+]

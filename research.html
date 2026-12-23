@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSDC Lab</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
+  <link rel="preload" href="data/site.json" as="fetch" crossorigin>
+  <link rel="preload" href="data/projects.json" as="fetch" crossorigin>
+  <link rel="preload" href="data/publications.json" as="fetch" crossorigin>
+  <script async src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13"></script>
+  <script defer src="assets/js/site.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.9/dist/cdn.min.js"></script>
+</head>
+<body x-data="lab" data-page="research" data-sets="projects publications">
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <div id="site-header"></div>
+  <main id="main">
+    <noscript><p class="wrap status">이 사이트의 콘텐츠를 보려면 JavaScript를 활성화해 주세요.</p></noscript>
+    <p class="wrap status" x-show="loading" role="status">콘텐츠를 불러오는 중입니다.</p>
+    <p class="wrap status" x-cloak x-show="error" role="alert" x-text="error"></p>
+    <template x-if="site && page && !loading && !error">
+      <div><section class="page-banner"><div class="wrap">
+  <p class="eyebrow" x-text="site.shortName"></p>
+  <h1 x-text="page.title"></h1><p x-text="page.description"></p>
+</div></section>
+<section class="wrap section editorial-row">
+  <div class="section-head">
+    <h2>Research Areas</h2>
+    <a href="#research-output">Projects &amp; Publications <span aria-hidden="true">↓</span></a>
+  </div>
+  <ul class="research-areas">
+    <template x-for="field in site.fields" :key="field.title">
+      <li>
+        <span class="field-icon" aria-hidden="true" x-html="icons[field.icon] || ''"></span>
+        <div><h3 x-text="field.title"></h3><p x-show="field.description" x-text="field.description"></p></div>
+      </li>
+    </template>
+  </ul>
+</section>
+<section id="research-output" class="wrap research-output" aria-labelledby="research-output-title">
+<h2 id="research-output-title">Projects &amp; Publications</h2>
+<div class="section editorial-row">
+  <div class="tabs" role="group" aria-label="연구 성과 구분">
+    <button class="transition duration-150" type="button" :aria-pressed="researchSet === 'projects'" @click="selectResearch('projects')">Projects</button>
+    <button class="transition duration-150" type="button" :aria-pressed="researchSet === 'publications'" @click="selectResearch('publications')">Publications</button>
+  </div>
+  <div>
+    <div class="filters">
+      <label>연도 <select x-model="year"><option value="">전체 연도</option><template x-for="option in researchYears" :key="option"><option :value="option" x-text="option"></option></template></select></label>
+      <label>구분 <select x-model="kind"><option value="">전체 구분</option><template x-for="option in researchTypes" :key="option"><option :value="option" x-text="option"></option></template></select></label>
+    </div>
+    <p x-show="!visibleResearch.length">조건에 맞는 연구 성과가 없습니다.</p>
+    <div class="research-list">
+      <template x-for="(item, index) in sortedResearch" :key="researchSet + index">
+        <article class="card research-card" x-show="matchesResearch(item)" x-transition:enter="motion" x-transition:enter-start="motion-from" x-transition:enter-end="motion-to" x-transition:leave="motion" x-transition:leave-start="motion-to" x-transition:leave-end="motion-from">
+          <span class="research-year" x-text="item.year"></span><div>
+            <span class="tag" x-text="item.type"></span><h2 x-text="item.title"></h2>
+            <p x-show="item.description" x-text="item.description"></p>
+          <p x-show="item.titleEn" x-text="item.titleEn"></p>
+          <p x-show="item.period" x-text="item.period"></p>
+          <template x-if="item.image"><img class="research-image" :src="item.image" :alt="item.title" loading="lazy"></template>
+          <ul class="flex flex-wrap gap-2 mt-2" x-show="item.keywords?.length"><template x-for="keyword in item.keywords || []" :key="keyword"><li class="tag" x-text="keyword"></li></template></ul>
+            <p x-show="item.authors" x-text="[item.authors, item.venue].filter(Boolean).join(' · ')"></p>
+            <a x-show="item.href" :href="item.href || null">상세 보기 <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </template>
+    </div>
+  </div>
+</div>
+</section>
+      </div>
+    </template>
+  </main>
+  <div id="site-footer"></div>
+</body>
+</html>

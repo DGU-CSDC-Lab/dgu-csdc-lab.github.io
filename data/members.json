@@ -1,0 +1,291 @@
+[
+  {
+    "name": "In-Nea Wang",
+    "role": "Research Professor",
+    "office": "New Engineering Building 5157",
+    "email": "innea@dgu.ac.kr",
+    "status": "Active",
+    "group": "Research Professor",
+    "image": "assets/images/members/in-nea-wang.png"
+  },
+  {
+    "name": "Bongjun Kim",
+    "role": "Ph.D. Student",
+    "office": "New Engineering Building 5157",
+    "email": "rprprp01@gmail.com",
+    "status": "Active",
+    "group": "Ph.D.",
+    "image": "assets/images/members/bongjun-kim.png"
+  },
+  {
+    "name": "Younghyun Lee",
+    "role": "Ph.D. Student",
+    "office": "New Engineering Building 5157",
+    "email": "younghyunlee@dgu.ac.kr",
+    "status": "Active",
+    "group": "Ph.D.",
+    "image": "assets/images/members/younghyun-lee.jpg"
+  },
+  {
+    "name": "Hwanwoong Lee",
+    "role": "Ph.D. Student",
+    "office": "New Engineering Building 5157",
+    "email": "CptYellow@dgu.ac.kr",
+    "status": "Active",
+    "group": "Ph.D.",
+    "image": "assets/images/members/jaewoong-lee.jpg"
+  },
+  {
+    "name": "Yerim Kim",
+    "role": "Ph.D. Student",
+    "office": "New Engineering Building 5157",
+    "email": "yerim1935@dgu.ac.kr",
+    "status": "Active",
+    "group": "Ph.D.",
+    "image": "assets/images/members/yerim-kim.jpg"
+  },
+  {
+    "name": "Sunoh Yun",
+    "role": "M.S. Alumni",
+    "office": "New Engineering Building 5157",
+    "email": "kinsha9410@dgu.ac.kr",
+    "status": "Alumni",
+    "group": "Alumni",
+    "image": "assets/images/members/sunoh-yun.jpg"
+  },
+  {
+    "name": "Kyuhyun Park",
+    "role": "M.S. Student",
+    "office": "New Engineering Building 5157",
+    "email": "pkh0307@dgu.ac.kr",
+    "status": "Active",
+    "group": "M.S.",
+    "image": "assets/images/members/kyuhyun-park.jpg"
+  },
+  {
+    "name": "Haneum Lee",
+    "role": "M.S. Student",
+    "office": "New Engineering Building 5157",
+    "email": "leehaneums2@naver.com",
+    "status": "Active",
+    "group": "M.S.",
+    "image": "assets/images/members/haneum-lee.jpg"
+  },
+  {
+    "name": "Suhyeon Moon",
+    "role": "M.S. Student",
+    "office": "New Engineering Building 5157",
+    "email": "2025120285@dgu.ac.kr",
+    "status": "Active",
+    "group": "M.S.",
+    "image": "assets/images/members/suhyeon-moon.png"
+  },
+  {
+    "name": "Dongkyeom Jang",
+    "role": "M.S. Student",
+    "office": "New Engineering Building 5157",
+    "email": "jangelliot0404@dgu.ac.kr",
+    "status": "Active",
+    "group": "M.S.",
+    "image": "assets/images/members/dongkyeom-jang.jpg"
+  },
+  {
+    "name": "Jongheon Baek",
+    "role": "M.S. Student",
+    "office": "New Engineering Building 5157",
+    "email": "imbjh7@dgu.ac.kr",
+    "status": "Active",
+    "group": "M.S.",
+    "image": "assets/images/members/jongheon-baek.png"
+  },
+  {
+    "name": "Eunji Jung",
+    "role": "Research Intern",
+    "office": "New Engineering Building 5157",
+    "email": "bian87@dgu.ac.kr",
+    "status": "Active",
+    "group": "Undergrad",
+    "image": "assets/images/members/eunji-jung.png"
+  },
+  {
+    "name": "Minhyeong Lee",
+    "role": "Research Intern",
+    "office": "New Engineering Building 5157",
+    "email": "koreamax012@gmail.com",
+    "status": "Active",
+    "group": "Undergrad",
+    "image": "assets/images/members/minhyeong-lee.png"
+  },
+  {
+    "name": "Yewon Kim",
+    "role": "Research Intern",
+    "office": "New Engineering Building 5157",
+    "email": "ennakim2422@gmail.com",
+    "status": "Active",
+    "group": "Undergrad",
+    "image": "assets/images/members/yewon-kim.png"
+  },
+  {
+    "name": "Donghyeon Ko",
+    "role": "Research Intern",
+    "office": "New Engineering Building 5157",
+    "email": "hanser0204@dgu.ac.kr",
+    "status": "Active",
+    "group": "Undergrad",
+    "image": "assets/images/members/donghyeon-ko.png"
+  },
+  {
+    "name": "Hyeongseok Lee",
+    "role": "Research Intern",
+    "office": "New Engineering Building 5157",
+    "email": "tyler0830@naver.com",
+    "status": "Active",
+    "group": "Undergrad",
+    "image": "assets/images/members/hyeongseok-lee.png"
+  },
+  {
+    "name": "Yiqin Jin",
+    "role": "Ph.D. Student",
+    "office": "",
+    "email": "jinyiqin@dgu.ac.kr",
+    "status": "Leave of absence",
+    "group": "Leave of absence",
+    "image": "assets/images/members/yiqin-jin.jpg"
+  },
+  {
+    "name": "Joshua Charles Jone",
+    "role": "M.S. Student",
+    "office": "",
+    "email": "joshuacharjones@gmail.com",
+    "status": "Leave of absence",
+    "group": "Leave of absence",
+    "image": "assets/images/members/joshua-charles-jone.png"
+  },
+  {
+    "name": "Jiwoo Seo",
+    "role": "Research Intern",
+    "office": "",
+    "email": "gwoo0510@dgu.ac.kr",
+    "status": "Leave of absence",
+    "group": "Leave of absence",
+    "image": "assets/images/members/jiwoo-seo.png"
+  },
+  {
+    "name": "Zhihua Hu",
+    "role": "M.S. Alumni",
+    "office": "New Engineering Building 5157",
+    "email": "huzh21@dgu.ac.kr",
+    "status": "Alumni",
+    "group": "Alumni",
+    "image": "assets/images/members/zhihua-hu.jpg"
+  },
+  {
+    "name": "Sunkyu Kim",
+    "role": "M.S. Alumni",
+    "office": "New Engineering Building 5157",
+    "email": "code@dgu.ac.kr",
+    "status": "Alumni",
+    "group": "Alumni",
+    "image": "assets/images/members/sunkyu-kim.jpg"
+  },
+  {
+    "name": "Yeonwoo Choi",
+    "role": "M.S. Alumni",
+    "office": "New Engineering Building 5157",
+    "email": "twoimo@dgu.ac.kr",
+    "status": "Alumni",
+    "group": "Alumni",
+    "image": "assets/images/members/yeonwoo-choi.jpg"
+  },
+  {
+    "name": "Yunfei Li",
+    "role": "M.S. Alumni",
+    "office": "New Engineering Building 5157",
+    "email": "liyunfei@dgu.ac.kr",
+    "status": "Alumni",
+    "group": "Alumni",
+    "image": "assets/images/members/yunfei-li.png"
+  },
+  {
+    "name": "Danha Kim",
+    "role": "M.S. Alumni",
+    "office": "New Engineering Building 5157",
+    "email": "vacuitas01@dgu.ac.kr",
+    "status": "Alumni",
+    "group": "Alumni",
+    "image": "assets/images/members/danha-kim.png"
+  },
+  {
+    "name": "MINGCHEN ZHANG",
+    "role": "M.S. Alumni",
+    "office": "New Engineering Building 5157",
+    "email": "wundermilch@dgu.ac.kr",
+    "status": "Alumni",
+    "group": "Alumni",
+    "image": "assets/images/members/mingchen-zhang.png"
+  },
+  {
+    "name": "Younghae Seo",
+    "role": "M.S. Alumni",
+    "office": "New Engineering Building 5157",
+    "email": "0hae@dgu.ac.kr",
+    "status": "Alumni",
+    "group": "Alumni",
+    "image": "assets/images/members/younghae-seo.jpg"
+  },
+  {
+    "name": "Sunah Lee",
+    "role": "Undergraduate Intern Alumni",
+    "office": "",
+    "email": "dostjsdkalsd@naver.com",
+    "status": "Alumni",
+    "group": "Alumni",
+    "image": "assets/images/members/sunah-lee.png"
+  },
+  {
+    "name": "Donggu Chung",
+    "role": "Undergraduate Intern Alumni",
+    "office": "",
+    "email": "dsaf2007@dgu.ac.kr",
+    "status": "Alumni",
+    "group": "Alumni",
+    "image": "assets/images/members/donggu-chung.png"
+  },
+  {
+    "name": "Seokwon Park",
+    "role": "Undergraduate Intern Alumni",
+    "office": "",
+    "email": "rty3394@dgu.ac.kr",
+    "status": "Alumni",
+    "group": "Alumni",
+    "image": "assets/images/members/seokwon-park.png"
+  },
+  {
+    "name": "Kyungmin Kim",
+    "role": "Undergraduate Intern Alumni",
+    "office": "",
+    "email": "qaws2051@gmail.com",
+    "status": "Alumni",
+    "group": "Alumni",
+    "image": "assets/images/members/kyungmin-kim.png"
+  },
+  {
+    "name": "Sieun Lee",
+    "role": "Undergraduate Intern Alumni",
+    "office": "",
+    "email": "supiya0908@naver.com",
+    "status": "Alumni",
+    "group": "Alumni",
+    "image": "assets/images/members/sieun-lee.png"
+  },
+  {
+    "name": "Minje Park",
+    "role": "Undergraduate Intern Alumni",
+    "office": "",
+    "email": "pmj6823@dgu.ac.kr",
+    "status": "Alumni",
+    "group": "Alumni",
+    "image": "assets/images/members/minje-park.png"
+  }
+
+]

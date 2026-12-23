@@ -1,0 +1,128 @@
+{
+  "name": "Computer Security & Distributed Computing Lab",
+  "shortName": "CSDC LAB",
+  "home": {
+    "title": "CSDC Lab",
+    "affiliation": "동국대학교 컴퓨터공학과",
+    "slogan": "클라우드에서 엣지까지, 안전하고 신뢰할 수 있는 컴퓨팅 시스템을 연구합니다.",
+    "recruitment": "함께 연구할 석사·박사과정 학생과 학부연구생을 모집합니다."
+  },
+  "affiliation": "Department of Computer Science and Engineering, Dongguk University",
+  "university": "Dongguk University",
+  "intro": "Our lab is in Department of Computer Science and Engineering of Dongguk University. Computer security and distributed computing are the primary interest on research. We are concentrating on cloud computing, computer security, AI, blockchain technology and IoT. Please check our project & publications page, then you can find the details of our research projects.",
+  "contact": {
+    "address": "New Engineering bldg #5157, Dongguk University, 30, Pildong-ro 1-gil, Jung-gu, Seoul, Republic of Korea (04620)",
+    "room": "동국대학교 신공학관 5157호",
+    "phone": "+82-2-2290-1429",
+    "email": "yanyenli@dongguk.edu",
+    "application": "관심 있는 분은 연구 분야와 간단한 자기소개를 이메일로 보내 주세요. 이력서나 관련 프로젝트 링크가 있다면 함께 첨부해 주세요.",
+    "localPhone": "02-2290-1429"
+  },
+  "fields": [
+    {
+      "title": "Cloud Computing",
+      "description": "클라우드·엣지 환경의 분산 처리와 자원 관리를 연구합니다.",
+      "icon": "cloud"
+    },
+    {
+      "title": "Computer Security",
+      "description": "시스템과 네트워크 보안, 개인정보 보호 기술을 연구합니다.",
+      "icon": "shield"
+    },
+    {
+      "title": "AI",
+      "description": "영상 인식과 이상 탐지에 기계학습을 적용합니다.",
+      "icon": "spark"
+    },
+    {
+      "title": "Blockchain",
+      "description": "분산 원장을 활용한 데이터 관리와 서비스 모델을 연구합니다.",
+      "icon": "blocks"
+    },
+    {
+      "title": "IoT",
+      "description": "센서와 연결 기기의 데이터를 수집하고 분석하는 시스템을 연구합니다.",
+      "icon": "network"
+    }
+  ],
+  "navigation": [
+    "index",
+    "research",
+    { "label": "People", "pages": ["professor", "members"] },
+    "news",
+    "activities",
+    "equipment",
+    "contact"
+  ],
+  "pages": [
+    {
+      "id": "index",
+      "label": "Home",
+      "title": "Home",
+      "description": "",
+      "href": "index.html"
+    },
+    {
+      "id": "professor",
+      "label": "Professor",
+      "title": "Professor",
+      "description": "교수님의 연구 분야, 학력 및 경력을 소개합니다.",
+      "href": "professor.html"
+    },
+    {
+      "id": "members",
+      "label": "Members",
+      "title": "Members",
+      "description": "CSDC 연구실에서 함께 연구하는 구성원을 소개합니다.",
+      "href": "members.html"
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "title": "Projects & Publications",
+      "description": "연구 프로젝트와 논문을 살펴보세요.",
+      "href": "research.html"
+    },
+    {
+      "id": "news",
+      "label": "News",
+      "title": "Lab News",
+      "description": "연구실의 수상과 구성원 소식을 연도별로 살펴보세요.",
+      "href": "news.html"
+    },
+    {
+      "id": "equipment",
+      "label": "Equipment",
+      "title": "Equipment",
+      "description": "연구실 공용 장비와 개인 연구 장비의 사양입니다.",
+      "href": "equipment.html"
+    },
+    {
+      "id": "activities",
+      "label": "Activities",
+      "title": "Activities",
+      "description": "학회, 세미나, 연구실 모임의 기록입니다.",
+      "href": "activities.html"
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "title": "Contact",
+      "description": "연구실 방문과 지원에 필요한 정보를 확인하세요.",
+      "href": "contact.html"
+    }
+  ],
+  "images": {
+    "logo": "assets/images/shared/dongguk-logo.png",
+    "home": {
+      "src": "assets/images/home/lab-panorama.png",
+      "alt": "CSDC 연구실 내부 전경"
+    },
+    "equipment": [
+      "assets/images/equipment/lab-equipment-01.jpg",
+      "assets/images/equipment/lab-equipment-02.png",
+      "assets/images/equipment/lab-equipment-03.png",
+      "assets/images/equipment/lab-equipment-04.png"
+    ]
+  }
+}

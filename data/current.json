@@ -1,0 +1,462 @@
+{
+  "site.json": {
+    "labName": "Computer Security & Distributed Computing Lab",
+    "shortName": "CSDC LAB",
+    "university": "Dongguk University",
+    "department": "Department of Computer Science and Engineering",
+    "welcomeTitle": "Welcome to CSDC Lab!",
+    "welcomeDescription": "Our lab is in Department of Computer Science and Engineering of Dongguk University. Computer security and distributed computing are the primary interest on research. We are concentrating on cloud computing, computer security, AI, blockchain technology and IoT. Please check our project & publications page, then you can find the details of our research projects.",
+    "researchInterests": [
+      "Cloud Computing",
+      "Computer Security",
+      "Artificial Intelligence",
+      "Blockchain Technology",
+      "Internet of Things (IoT)"
+    ],
+    "contact": {
+      "address": "New Engineering bldg #5157, Dongguk University, 30, Pildong-ro 1-gil, Jung-gu, Seoul, Republic of Korea (04620)",
+      "tel": "+82-2-2290-1429 / 02-2290-1429",
+      "email": "yanyenli@dongguk.edu"
+    }
+  },
+  "professor.json": {
+    "name": "Junho Jeong (정준호)",
+    "title": "Professor",
+    "office": "New Engineering Building 10136",
+    "email": "yanyenli@dongguk.edu",
+    "tel": "+82-2-2290-1429",
+    "photo": "assets/images/professor.jpg",
+    "profile": "Jeong received the B.S. degree from the Department of Computer Science and Engineering, Dongguk University, Seoul, Korea, in 2007, and M.S. and Ph.D. degrees from the Department of Computer Science and Engineering, Dongguk University, Seoul, Korea in 2009 and 2015, respectively. He was a research professor of Electronic Commerce Institute, Dongguk University, Gyeongju, Korea, from 2015–2019. And he was a research professor of Department of Computer Science and Engineering, Dongguk University, Seoul, Korea until 2019 Aug. And he was an assistant professor of the Department of Computer Science and Engineering, Kongju National University, Cheonan, Korea from 2019~2021. Currently, he is an assistant professor of the Department of Computer Science and Engineering, Dongguk University, Seoul, Korea.",
+    "education": [
+      { "period": "2015", "degree": "Ph.D. in Computer Science and Engineering", "school": "Dongguk University, Seoul, Korea" },
+      { "period": "2009", "degree": "M.S. in Computer Science and Engineering", "school": "Dongguk University, Seoul, Korea" },
+      { "period": "2007", "degree": "B.S. in Computer Science and Engineering", "school": "Dongguk University, Seoul, Korea" }
+    ],
+    "career": [
+      { "period": "2021 ~ Present", "role": "Assistant Professor", "affiliation": "Dept. of Computer Science and Engineering, Dongguk University, Seoul" },
+      { "period": "2019 ~ 2021", "role": "Assistant Professor", "affiliation": "Dept. of Computer Science and Engineering, Kongju National University, Cheonan" },
+      { "period": "2019 ~ 2019.08", "role": "Research Professor", "affiliation": "Dept. of Computer Science and Engineering, Dongguk University, Seoul" },
+      { "period": "2015 ~ 2019", "role": "Research Professor", "affiliation": "Electronic Commerce Institute, Dongguk University, Gyeongju" }
+    ],
+    "researchAreas": [
+      "Computer Security",
+      "Privacy Preserving",
+      "Distributed System",
+      "Network Security",
+      "Secure Software"
+    ]
+  },
+  "equipment.json": {
+    "public": [
+      {
+        "name": "Workstation PC",
+        "category": "Public Equipment",
+        "specs": "Intel(R) Xeon(R) Gold 6226R CPU @ 2.90GHz, 128GB RAM, NVIDIA RTX A6000 × 3, SSD 1TB × 1, HDD 2TB × 4"
+      },
+      {
+        "name": "File/Data Storage",
+        "category": "Public Equipment",
+        "specs": "Synology 2Bay NAS 3.6 TB"
+      }
+    ],
+    "personal": [
+      {
+        "name": "High-end PC 1",
+        "category": "Personal Equipment",
+        "specs": "Intel i9-12900K, 32GB RAM, RTX 4070Ti Super"
+      },
+      {
+        "name": "High-end PC 2",
+        "category": "Personal Equipment",
+        "specs": "AMD RYZEN7 5800X, 32GB RAM, RTX 3080Ti"
+      },
+      {
+        "name": "High-end PC 3",
+        "category": "Personal Equipment",
+        "specs": "Intel i9-10850K, 64GB RAM, RTX 3090"
+      },
+      {
+        "name": "High-end PC 4",
+        "category": "Personal Equipment",
+        "specs": "Intel i7-11700K, 32GB RAM, RTX 3080"
+      }
+    ]
+  },
+  "news.json": [
+    { "date": "2025.11", "content": "이형석, 김예원 연구원의 논문이 한국지능시스템학회 추계학술대회에서 우수논문상을 수상하였습니다.", "tag": "Award" },
+    { "date": "2025.11", "content": "이한음 연구원의 논문이 The 26th International Symposium on Advanced Intelligent Systems(ISIS 2025) 학회에서 Best Presentation Award를 수상하였습니다.", "tag": "Award" },
+    { "date": "2025.08", "content": "CSDC 연구실에 새 구성원이 참여합니다. (학부인턴: 이민형, 이형석, 김예원)", "tag": "Member" },
+    { "date": "2025.04", "content": "CSDC 연구실에 새 구성원이 참여합니다. (학부인턴: 고동현)", "tag": "Member" },
+    { "date": "2025.03", "content": "CSDC 연구실에 새 구성원이 참여합니다. (석사과정: 장동겸, 문수현, 이한음)", "tag": "Member" },
+    { "date": "2024.11", "content": "CSDC 연구실에 새 구성원이 참여합니다. (학부인턴: 백종헌)", "tag": "Member" },
+    { "date": "2024.09", "content": "CSDC 연구실에 새 구성원이 참여합니다. (석사과정: 윤현석, 박규현)", "tag": "Member" },
+    { "date": "2024.09", "content": "CSDC 연구실에 새 구성원이 참여합니다. (박사과정: 이재웅)", "tag": "Member" },
+    { "date": "2024.03", "content": "CSDC 연구실에 새 구성원이 참여합니다. (학부인턴: 박지민, 정은지)", "tag": "Member" },
+    { "date": "2024.03", "content": "CSDC 연구실에 새 구성원이 참여합니다. (석사과정: 김예림)", "tag": "Member" },
+    { "date": "2023.12", "content": "김선규 연구원의 논문이 The 24th International Symposium on Advanced Intelligent Systems(ISIS 2023) 학회에서 Best Presentation Award를 수상하였습니다.", "tag": "Award" },
+    { "date": "2023.09", "content": "CSDC 연구실에 새 구성원이 참여합니다. (석사과정: 장명침, 서영해)", "tag": "Member" },
+    { "date": "2023.08", "content": "CSDC 연구실에 새 구성원이 참여합니다. (박사과정: 진이친)", "tag": "Member" },
+    { "date": "2023.07", "content": "CSDC 연구실에 새 구성원이 참여합니다. (석사과정: 김단하)", "tag": "Member" },
+    { "date": "2023.06", "content": "CSDC 연구실에 새 구성원이 참여합니다. (학부인턴: 서지우)", "tag": "Member" },
+    { "date": "2023.04", "content": "CSDC 연구실에 새 구성원이 참여합니다. (학부인턴: 임준영)", "tag": "Member" },
+    { "date": "2023.04", "content": "CSDC 연구실에 새 구성원이 참여합니다. (석사과정: 이운비)", "tag": "Member" },
+    { "date": "2023.01", "content": "CSDC 연구실에 새 구성원이 참여합니다. (학부인턴: 박민제)", "tag": "Member" },
+    { "date": "2022.11", "content": "김선규 연구원의 논문이 한국멀티미디어학회 추계학술대회 우수논문으로 선정되었습니다.", "tag": "Award" },
+    { "date": "2022.10", "content": "CSDC 연구실에 새 구성원이 참여합니다. (학부인턴: 박석원)", "tag": "Member" },
+    { "date": "2022.02", "content": "CSDC 연구실에 새 구성원이 참여합니다. (박사과정: 이영현, 석사과정: 김선규, 최연우, Joshua)", "tag": "Member" },
+    { "date": "2021.12", "content": "스마트 치안 데이터 활용 및 응용서비스 공모전에서 수상하였습니다. (김봉준, 김선규, 최연우)", "tag": "Award" }
+  ],
+  "awards.json": [
+    {
+      "date": "2025.11",
+      "event": "한국지능시스템학회 추계학술대회",
+      "award": "우수논문상 수상",
+      "authors": "이형석, 김예원, 왕인내, 정준호",
+      "title": "다중 센서 데이터 기반 K-Means 동적 임계값과 Isolation Forest를 활용한 스마트홈 생활 패턴 이상 탐지"
+    },
+    {
+      "date": "2025.11",
+      "event": "The 26th International Symposium on Advanced Intelligent Systems (ISIS 2025)",
+      "award": "Best Presentation Award",
+      "authors": "Haneum Lee, In-Nea Wang and Junho Jeong",
+      "title": "Error-Type Analysis for Fall Detection in Multi-Person Environments"
+    },
+    {
+      "date": "2025.05",
+      "event": "한국게임학회 춘계학술발표대회",
+      "award": "우수발표상 수상",
+      "authors": "이재웅, 박규현, 정준호, 이영숙",
+      "title": "웹 기반 생성형 AI 활용을 위한 캐릭터 동작 분류 연구: 스크롤 방식 2D 액션 슈팅 게임의 코어 메카닉 기반 인터랙션 이미지 생성을 중심으로"
+    },
+    {
+      "date": "2024.06",
+      "event": "한국스마트치안학회",
+      "award": "우수발표상 & 최우수발표상 수상",
+      "authors": "서영해, 김봉준, 박지민, 정준호",
+      "title": "세분화를 이용한 하향식 자세 추정 기반 낙상 탐지 성능 향상 연구"
+    },
+    {
+      "date": "2024.06",
+      "event": "한국스마트치안학회",
+      "award": "우수발표상 & 최우수발표상 수상",
+      "authors": "임준영, 김봉준, 서은정, 정준호",
+      "title": "드론 영상에서 속성 정보 필터링을 통한 사람 재식별 성능 향상 연구"
+    },
+    {
+      "date": "2024.04",
+      "event": "한국지능시스템학회 춘계학술대회",
+      "award": "우수논문상 수상",
+      "authors": "이운비, 서상현, 정준호",
+      "title": "CCBUNet3+: 개선된 주의집중 메커니즘과 통합된 다중 스케일 특징을 활용한 뇌종양 분할"
+    },
+    {
+      "date": "2024.04",
+      "event": "한국지능시스템학회 춘계학술대회",
+      "award": "우수논문상 수상",
+      "authors": "박지민, 김봉준, 서영해, 정준호",
+      "title": "스켈레톤 기반 낙상 탐지 모델 성능 개선을 위한 합성 데이터 연구"
+    },
+    {
+      "date": "2023.12",
+      "event": "The 24th International Symposium on Advanced Intelligent Systems (ISIS 2023)",
+      "award": "Best Presentation Award",
+      "authors": "Sunkyu Kim, Bongjun Kim, and Junho Jeong",
+      "title": "Attribute-guided person re-identification method robust to low-resolution drone footage"
+    },
+    {
+      "date": "2022.11",
+      "event": "한국멀티미디어학회",
+      "award": "우수논문발표상 수상",
+      "authors": "김선규, 김봉준, 정준호",
+      "title": "드론 영상 촬영 고도에 따른 인물 재식별을 위한 게임엔진 기반 데이터셋 생성 연구"
+    },
+    {
+      "date": "2022.06",
+      "event": "한국스마트치안학회",
+      "award": "우수논문발표상 수상",
+      "authors": "이승헌, 김봉준, 정준호",
+      "title": "정치적 온라인 커뮤니티 댓글 기반 비정치적 온라인 커뮤니티 정치성향 분석"
+    },
+    {
+      "date": "2021.12",
+      "event": "스마트 치안 데이터 활용 및 응용서비스 공모전",
+      "award": "대상 (1st prize) / 최우수상 (2nd prize)",
+      "authors": "김봉준, 김선규, 최연우",
+      "title": "스마트 치안 아이디어 제안 분야 대상 / 데이터셋 활용 응용 서비스 개발 분야 최우수상"
+    }
+  ],
+  "members.json": [
+    { "name": "In-Nea Wang", "role": "Research Professor", "category": "Research Professor", "office": "New Engineering Building 5157", "email": "innea@dgu.ac.kr", "status": "Active" },
+    { "name": "Bongjun Kim", "role": "Ph.D. Student", "category": "Ph.D.", "office": "New Engineering Building 5157", "email": "rprprp01@gmail.com", "status": "Active" },
+    { "name": "Younghyun Lee", "role": "Ph.D. Student", "category": "Ph.D.", "office": "New Engineering Building 5157", "email": "younghyunlee@dgu.ac.kr", "status": "Active" },
+    { "name": "Jaewoong Lee", "role": "Ph.D. Student", "category": "Ph.D.", "office": "New Engineering Building 5157", "email": "2024127094@dgu.ac.kr", "status": "Active" },
+    { "name": "Yerim Kim", "role": "Ph.D. Student", "category": "Ph.D.", "office": "New Engineering Building 5157", "email": "yerim1935@dgu.ac.kr", "status": "Active" },
+    { "name": "Sunoh Yun", "role": "M.S. Student", "category": "M.S.", "office": "New Engineering Building 5157", "email": "kinsha9410@dgu.ac.kr", "status": "Active" },
+    { "name": "Kyuhyun Park", "role": "M.S. Student", "category": "M.S.", "office": "New Engineering Building 5157", "email": "pkh0307@dgu.ac.kr", "status": "Active" },
+    { "name": "Haneum Lee", "role": "M.S. Student", "category": "M.S.", "office": "New Engineering Building 5157", "email": "leehaneums2@naver.com", "status": "Active" },
+    { "name": "Suhyeon Moon", "role": "M.S. Student", "category": "M.S.", "office": "New Engineering Building 5157", "email": "2025120285@dgu.ac.kr", "status": "Active" },
+    { "name": "Dongkyeom Jang", "role": "M.S. Student", "category": "M.S.", "office": "New Engineering Building 5157", "email": "jangelliot0404@dgu.ac.kr", "status": "Active" },
+    { "name": "Jongheon Baek", "role": "Research Intern", "category": "Undergrad", "office": "New Engineering Building 5157", "email": "imbjh7@dgu.ac.kr", "status": "Active" },
+    { "name": "Eunji Jung", "role": "Research Intern", "category": "Undergrad", "office": "New Engineering Building 5157", "email": "bian87@dgu.ac.kr", "status": "Active" },
+    { "name": "Minhyeong Lee", "role": "Research Intern", "category": "Undergrad", "office": "New Engineering Building 5157", "email": "koreamax012@gmail.com", "status": "Active" },
+    { "name": "Yewon Kim", "role": "Research Intern", "category": "Undergrad", "office": "New Engineering Building 5157", "email": "ennakim2422@gmail.com", "status": "Active" },
+    { "name": "Donghyeon Ko", "role": "Research Intern", "category": "Undergrad", "office": "New Engineering Building 5157", "email": "hanser0204@dgu.ac.kr", "status": "Active" },
+    { "name": "Hyeongseok Lee", "role": "Research Intern", "category": "Undergrad", "office": "New Engineering Building 5157", "email": "tyler0830@naver.com", "status": "Active" },
+    { "name": "Yiqin Jin", "role": "Ph.D. Student", "category": "Leave of absence", "office": "", "email": "jinyiqin@dgu.ac.kr", "status": "Leave of absence" },
+    { "name": "Joshua Charles Jone", "role": "M.S. Student", "category": "Leave of absence", "office": "", "email": "joshuacharjones@gmail.com", "status": "Leave of absence" },
+    { "name": "Jiwoo Seo", "role": "Research Intern", "category": "Leave of absence", "office": "", "email": "gwoo0510@dgu.ac.kr", "status": "Leave of absence" },
+    { "name": "Zhihua Hu", "role": "M.S. Alumni", "category": "Alumni", "office": "New Engineering Building 5157", "email": "huzh21@dgu.ac.kr", "status": "Alumni" },
+    { "name": "Sunkyu Kim", "role": "M.S. Alumni", "category": "Alumni", "office": "New Engineering Building 5157", "email": "code@dgu.ac.kr", "status": "Alumni" },
+    { "name": "Yeonwoo Choi", "role": "M.S. Alumni", "category": "Alumni", "office": "New Engineering Building 5157", "email": "twoimo@dgu.ac.kr", "status": "Alumni" },
+    { "name": "Yunfei Li", "role": "M.S. Alumni", "category": "Alumni", "office": "New Engineering Building 5157", "email": "liyunfei@dgu.ac.kr", "status": "Alumni" },
+    { "name": "Danha Kim", "role": "M.S. Alumni", "category": "Alumni", "office": "New Engineering Building 5157", "email": "vacuitas01@dgu.ac.kr", "status": "Alumni" },
+    { "name": "MINGCHEN ZHANG", "role": "M.S. Alumni", "category": "Alumni", "office": "New Engineering Building 5157", "email": "wundermilch@dgu.ac.kr", "status": "Alumni" },
+    { "name": "Younghae Seo", "role": "M.S. Alumni", "category": "Alumni", "office": "New Engineering Building 5157", "email": "0hae@dgu.ac.kr", "status": "Alumni" },
+    { "name": "Sunah Lee", "role": "Undergraduate Intern Alumni", "category": "Alumni", "office": "", "email": "dostjsdkalsd@naver.com", "status": "Alumni" },
+    { "name": "Donggu Chung", "role": "Undergraduate Intern Alumni", "category": "Alumni", "office": "", "email": "dsaf2007@dgu.ac.kr", "status": "Alumni" },
+    { "name": "Seokwon Park", "role": "Undergraduate Intern Alumni", "category": "Alumni", "office": "", "email": "rty3394@dgu.ac.kr", "status": "Alumni" },
+    { "name": "Kyungmin Kim", "role": "Undergraduate Intern Alumni", "category": "Alumni", "office": "", "email": "qaws2051@gmail.com", "status": "Alumni" },
+    { "name": "Sieun Lee", "role": "Undergraduate Intern Alumni", "category": "Alumni", "office": "", "email": "supiya0908@naver.com", "status": "Alumni" },
+    { "name": "Minje Park", "role": "Undergraduate Intern Alumni", "category": "Alumni", "office": "", "email": "pmj6823@dgu.ac.kr", "status": "Alumni" },
+    { "name": "Junyoung Im", "role": "Undergraduate Intern Alumni", "category": "Alumni", "office": "", "email": "jade1087@dgu.ac.kr", "status": "Alumni" },
+    { "name": "Jimin Park", "role": "Undergraduate Intern Alumni", "category": "Alumni", "office": "", "email": "batmin0618@naver.com", "status": "Alumni" }
+  ],
+  "projects.json": [
+    {
+      "status": "Ongoing",
+      "titleKo": "효과적인 지능형 융합 보안 서비스 개발을 위한 오픈 소스 시뮬레이터 연구",
+      "titleEn": "A Study of Open Source Simulator for Effective Intelligent Convergence Security Service Development",
+      "period": "2021-06-01 ~ 2024-02-28",
+      "keywords": ["Convergence Security Service", "Secure Smart City", "Information Security", "Deep Learning", "Resource Allocation Scheduling", "Open Source Software"]
+    },
+    {
+      "status": "Ongoing",
+      "titleKo": "스마트 커뮤니티 폴리싱 시스템(Googi) 개발",
+      "titleEn": "Development of smart community policing system(Googi)",
+      "period": "2018-06-01 ~ 2025-02-28",
+      "keywords": ["Drone", "Aerial Surveillance", "Video Recognition", "Re-identification", "Explainable AI(XAI)", "Synthetic datasets", "GTA(Grand Theft Auto) V"]
+    },
+    {
+      "status": "Ongoing",
+      "titleKo": "치안현장 맞춤형 연구개발사업 (폴리스랩 2.0)",
+      "titleEn": "Management for Police Field customized research and development",
+      "period": "2022-07-01 ~ 2024-12-31",
+      "keywords": ["Fall detection", "Human Pose Estimation", "Computer Vision", "Visual Surveillance", "Depth Estimation", "Unreal Engine", "Synthetic datasets"]
+    },
+    {
+      "status": "Previous",
+      "titleKo": "안전한 S/W 제작 교육콘텐츠 개발",
+      "titleEn": "",
+      "period": "2022-04-14 ~ 2022-10-13",
+      "keywords": []
+    },
+    {
+      "status": "Previous",
+      "titleKo": "안전한 스마트 시티를 위한 융합 보안 서비스의 자동화 지원 시스템 연구",
+      "titleEn": "A Study of Automation Support System of Convergence Security Service for Secure Smart City",
+      "period": "2020.06 ~ 2021.02",
+      "keywords": []
+    },
+    {
+      "status": "Previous",
+      "titleKo": "투명성과 프라이버시를 보장하는 개인 후원 시스템 모델 연구",
+      "titleEn": "A Study of Private Support System Model for Ensuring Transparency and Privacy",
+      "period": "2017.06 ~ 2020.05",
+      "keywords": []
+    },
+    {
+      "status": "Previous",
+      "titleKo": "바이너리 파일의 보안약점 분석을 위한 타입 정보 재구성 기법 연구",
+      "titleEn": "A Study on the Reconstruction Method on Type Information for Binary File Weakness Analysis",
+      "period": "2017.03 ~ 2019.02",
+      "keywords": []
+    },
+    {
+      "status": "Previous",
+      "titleKo": "안전하고 효율적인 집단 분산 결제 시스템",
+      "titleEn": "A Study on Secure and Efficient Group Divisible Payment System",
+      "period": "2016.09 ~ 2017.08",
+      "keywords": []
+    },
+    {
+      "status": "Previous",
+      "titleKo": "스마트 IoT 디바이스를 위한 기계학습 기반 IoT-Cloud 융합 가상기계 시스템 개발",
+      "titleEn": "Development of the Machine Learning based IoT-Cloud Fusion Virtual Machine System for Smart IoT Device",
+      "period": "2016.06 ~ 2019.05",
+      "keywords": []
+    },
+    {
+      "status": "Previous",
+      "titleKo": "바이너리 파일에 대한 보안약점 분석 및 함수 요약정보 생성기술 연구",
+      "titleEn": "",
+      "period": "2016.06 ~ 2017.11",
+      "keywords": []
+    },
+    {
+      "status": "Previous",
+      "titleKo": "중소기업 및 도시형소공인의 국내 및 해외에서의 사업활성화를 위한 한류스타 및 유명인과의 협력 제품 개발과 비즈니스 매칭 플랫폼 개발",
+      "titleEn": "Development of business matching platform and collaboration product with celebrity and korean stars for the domestic and overseas business activation of small business and manufactures",
+      "period": "2015.06 ~ 2016.05",
+      "keywords": []
+    }
+  ],
+  "activities.json": [
+    { "year": 2025, "title": "2025 동국인 등산대회" },
+    { "year": 2025, "title": "ICEIC 2025 International Conference" },
+    { "year": 2025, "title": "ISIS2025 International Conference" },
+    { "year": 2025, "title": "2025 AI대학원 심포지엄" },
+    { "year": 2024, "title": "2024 한국지능시스템학회 추계학술대회" },
+    { "year": 2024, "title": "2024 한국지능시스템학회 춘계학술대회" },
+    { "year": 2024, "title": "2024 한국컴퓨터종합학술대회" },
+    { "year": 2024, "title": "2024 한국스마트치안학회 국내학술대회" },
+    { "year": 2023, "title": "기업연계형 연구개발 인력양성사업 동계 워크샵" },
+    { "year": 2023, "title": "ICFICE 2023 International Conference" },
+    { "year": 2023, "title": "2023 한국지능시스템학회 춘계학술대회" },
+    { "year": 2023, "title": "ICAEIC 2023 International Conference" },
+    { "year": 2022, "title": "한국지능시스템학회 춘계학술대회" },
+    { "year": 2022, "title": "한국멀티미디어학회 추계학술대회" },
+    { "year": 2021, "title": "스마트 치안 데이터 활용 및 응용서비스 공모전 상장 수여식" }
+  ],
+  "publications.json": [
+    {
+      "type": "Journal (SCI/SCIE)",
+      "year": 2025,
+      "authors": "Chi Zhang, Junho Jeong and Jin-Woo Jung",
+      "title": "Anomaly Detection Over Multi-Relational Graphs Using Graph Structure Learning and Multi-Scale Meta-Path Graph Aggregation",
+      "venue": "IEEE Access, vol. 13, pp. 60303-60316, 2025. (IF 3.6, JCR Q2)"
+    },
+    {
+      "type": "Journal (SCI/SCIE)",
+      "year": 2025,
+      "authors": "Bongjun Kim, Sunkyu Kim, Seokwon Park and Junho Jeong",
+      "title": "Person Re-Identification with Attribute-Guided Robust-to-Low-Resolution Drone Footage Considering Fog/Edge Computing",
+      "venue": "Sensors, vol. 25, pp. 1819, 2025. (IF 3.5, JCR Q2)"
+    },
+    {
+      "type": "Journal (SCI/SCIE)",
+      "year": 2024,
+      "authors": "Zhihua Hu, Bongjun Kim, and Junho Jeong",
+      "title": "A Study on Mechanization, Data, and Insurance Challenges for Agriculture Based on Hyperledger Fabric",
+      "venue": "IEEE Access, vol. 12, pp. 144855-144869, 2024. (IF 3.6, JCR Q2)"
+    },
+    {
+      "type": "Journal (SCI/SCIE)",
+      "year": 2023,
+      "authors": "Syed Thouheed Ahmed, V Vinoth Kumar and Junho Jeong",
+      "title": "Heterogeneous workload-based consumer resource recommendation model for smart cities: EHealth edge–cloud connectivity using federated split learning",
+      "venue": "IEEE Transactions on Consumer Electronics, vol. 70, no. 1, pp. 4187-4196, 2023. (IF 4.3, JCR Q1)"
+    },
+    {
+      "type": "Journal (SCI/SCIE)",
+      "year": 2023,
+      "authors": "Jieun Park and Junho Jeong",
+      "title": "An Autoscaling System Based on Predicting the Demand for Resources and Responding to Failure in Forecasting",
+      "venue": "Sensors, vol. 23, pp. 9436, 2023. (IF 3.9, JCR Q2)"
+    },
+    {
+      "type": "Journal (SCI/SCIE)",
+      "year": 2023,
+      "authors": "Youngboo Kim and Junho Jeong",
+      "title": "A Simulation-Based Approach to Evaluate the Performance of Automated Surveillance Camera Systems for Smart Cities",
+      "venue": "Applied Sciences, vol. 13, no. 19, pp. 10682, 2023. (IF 2.7, JCR Q2)"
+    },
+    {
+      "type": "Journal (SCOPUS)",
+      "year": 2023,
+      "authors": "Junho Jeong",
+      "title": "Performance of Neural Computing Techniques in Communication Networks",
+      "venue": "Journal of Machine and Computing, vol. 03, pp. 092-102, 2023."
+    },
+    {
+      "type": "Journal (KCI)",
+      "year": 2020,
+      "authors": "Jungsook Kim and Junho Jeong",
+      "title": "Development of the Encryption System for IoT Device Based on Random Number Generator Using Sensor",
+      "venue": "Journal of Korean Institute of Intelligent Systems, vol. 30, no. 6, 2020."
+    },
+    {
+      "type": "International Conference",
+      "year": 2025,
+      "authors": "Suhyeon Moon, In-Nea Wang and Junho Jeong",
+      "title": "Building an Experimental Platform Using VR-Based CPTED Simulation",
+      "venue": "The 26th International Symposium on Advanced Intelligent Systems (ISIS), 2025"
+    },
+    {
+      "type": "International Conference",
+      "year": 2025,
+      "authors": "Haneum Lee, In-Nea Wang and Junho Jeong",
+      "title": "Error-Type Analysis for Fall Detection in Multi-Person Environments",
+      "venue": "The 26th International Symposium on Advanced Intelligent Systems (ISIS), 2025"
+    },
+    {
+      "type": "International Conference",
+      "year": 2025,
+      "authors": "Ye-Lim Kim, In-Nea Wang and Junho Jeong",
+      "title": "Efficient Encrypted Data Retrieval Using Multiple Bloom Filters on Blockchain",
+      "venue": "The 26th International Symposium on Advanced Intelligent Systems (ISIS), 2025"
+    },
+    {
+      "type": "International Conference",
+      "year": 2025,
+      "authors": "JongHeon Baek, SunOh Yun, In-Nea Wang and Junho Jeong",
+      "title": "A Malware Detection Method Using Visualized API Call Sequences",
+      "venue": "The 26th International Symposium on Advanced Intelligent Systems (ISIS), 2025"
+    },
+    {
+      "type": "International Conference",
+      "year": 2025,
+      "authors": "Bongjun Kim, Yinghai Xu and Junho Jeong",
+      "title": "A study of style transfer-based fall behaviour detection in variable illumination environments",
+      "venue": "International Conference on Electronics, Information, and Communication (ICEIC), 2025"
+    },
+    {
+      "type": "International Conference",
+      "year": 2025,
+      "authors": "Danha Kim, Youngboo Kim and Junho Jeong",
+      "title": "A Study on Simulation for Evaluating Surveillance Camera Systems in Real Urban Environments",
+      "venue": "International Conference on Electronics, Information, and Communication (ICEIC), 2025"
+    },
+    {
+      "type": "Domestic Conference",
+      "year": 2025,
+      "authors": "이형석, 김예원, 왕인내, 정준호",
+      "title": "다중 센서 데이터 기반 K-Means 동적 임계값과 Isolation Forest를 활용한 스마트홈 생활 패턴 이상 탐지",
+      "venue": "한국지능시스템학회 추계학술대회, 2025"
+    },
+    {
+      "type": "Domestic Conference",
+      "year": 2025,
+      "authors": "백종헌, 김도엽, 이다희, 정준호",
+      "title": "업무 태그를 활용한 민원 처리부서 자동분류 방법에 대한 연구",
+      "venue": "한국지능시스템학회 추계학술대회, 2025"
+    },
+    {
+      "type": "Domestic Conference",
+      "year": 2025,
+      "authors": "서영해, 김봉준, 정준호",
+      "title": "단안 카메라에서 깊이 추정을 이용한 낙상 탐지 개선 연구",
+      "venue": "대한전자공학회, 2025"
+    },
+    {
+      "type": "Domestic Conference",
+      "year": 2025,
+      "authors": "이재웅, 박규현, 정준호, 이영숙",
+      "title": "웹 기반 생성형 AI 활용을 위한 캐릭터 동작 분류 연구: 스크롤 방식 2D 액션 슈팅 게임의 코어 메카닉 기반 인터랙션 이미지 생성을 중심으로",
+      "venue": "한국게임학회, 2025"
+    },
+    {
+      "type": "Domestic Conference",
+      "year": 2025,
+      "authors": "박규현, 김봉준, 이재웅, 정준호",
+      "title": "게임엔진 기반 CPTED 보행로 설계 및 시뮬레이션 연구: 조도 환경 중심 접근",
+      "venue": "한국지능시스템학회, 2025"
+    },
+    {
+      "type": "Domestic Conference",
+      "year": 2025,
+      "authors": "윤현석, 김봉준, 정준호",
+      "title": "객체 인식 기기에서의 프라이버시 보호를 위한 실시간 비식별화 기법",
+      "venue": "한국지능시스템학회, 2025"
+    }
+  ]
+}

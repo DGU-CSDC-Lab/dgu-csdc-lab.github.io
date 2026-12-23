@@ -1,0 +1,142 @@
+[
+  {
+    "type": "Journal (SCI/SCIE)",
+    "year": 2025,
+    "authors": "Chi Zhang, Junho Jeong and Jin-Woo Jung",
+    "title": "Anomaly Detection Over Multi-Relational Graphs Using Graph Structure Learning and Multi-Scale Meta-Path Graph Aggregation",
+    "venue": "IEEE Access, vol. 13, pp. 60303-60316, 2025. (IF 3.6, JCR Q2)"
+  },
+  {
+    "type": "Journal (SCI/SCIE)",
+    "year": 2025,
+    "authors": "Bongjun Kim, Sunkyu Kim, Seokwon Park and Junho Jeong",
+    "title": "Person Re-Identification with Attribute-Guided Robust-to-Low-Resolution Drone Footage Considering Fog/Edge Computing",
+    "venue": "Sensors, vol. 25, pp. 1819, 2025. (IF 3.5, JCR Q2)"
+  },
+  {
+    "type": "Journal (SCI/SCIE)",
+    "year": 2024,
+    "authors": "Zhihua Hu, Bongjun Kim, and Junho Jeong",
+    "title": "A Study on Mechanization, Data, and Insurance Challenges for Agriculture Based on Hyperledger Fabric",
+    "venue": "IEEE Access, vol. 12, pp. 144855-144869, 2024. (IF 3.6, JCR Q2)"
+  },
+  {
+    "type": "Journal (SCI/SCIE)",
+    "year": 2023,
+    "authors": "Syed Thouheed Ahmed, V Vinoth Kumar and Junho Jeong",
+    "title": "Heterogeneous workload-based consumer resource recommendation model for smart cities: EHealth edge–cloud connectivity using federated split learning",
+    "venue": "IEEE Transactions on Consumer Electronics, vol. 70, no. 1, pp. 4187-4196, 2023. (IF 4.3, JCR Q1)"
+  },
+  {
+    "type": "Journal (SCI/SCIE)",
+    "year": 2023,
+    "authors": "Jieun Park and Junho Jeong",
+    "title": "An Autoscaling System Based on Predicting the Demand for Resources and Responding to Failure in Forecasting",
+    "venue": "Sensors, vol. 23, pp. 9436, 2023. (IF 3.9, JCR Q2)"
+  },
+  {
+    "type": "Journal (SCI/SCIE)",
+    "year": 2023,
+    "authors": "Youngboo Kim and Junho Jeong",
+    "title": "A Simulation-Based Approach to Evaluate the Performance of Automated Surveillance Camera Systems for Smart Cities",
+    "venue": "Applied Sciences, vol. 13, no. 19, pp. 10682, 2023. (IF 2.7, JCR Q2)"
+  },
+  {
+    "type": "Journal (SCOPUS)",
+    "year": 2023,
+    "authors": "Junho Jeong",
+    "title": "Performance of Neural Computing Techniques in Communication Networks",
+    "venue": "Journal of Machine and Computing, vol. 03, pp. 092-102, 2023."
+  },
+  {
+    "type": "Journal (KCI)",
+    "year": 2020,
+    "authors": "Jungsook Kim and Junho Jeong",
+    "title": "Development of the Encryption System for IoT Device Based on Random Number Generator Using Sensor",
+    "venue": "Journal of Korean Institute of Intelligent Systems, vol. 30, no. 6, 2020."
+  },
+  {
+    "type": "International Conference",
+    "year": 2025,
+    "authors": "Suhyeon Moon, In-Nea Wang and Junho Jeong",
+    "title": "Building an Experimental Platform Using VR-Based CPTED Simulation",
+    "venue": "The 26th International Symposium on Advanced Intelligent Systems (ISIS), 2025"
+  },
+  {
+    "type": "International Conference",
+    "year": 2025,
+    "authors": "Haneum Lee, In-Nea Wang and Junho Jeong",
+    "title": "Error-Type Analysis for Fall Detection in Multi-Person Environments",
+    "venue": "The 26th International Symposium on Advanced Intelligent Systems (ISIS), 2025"
+  },
+  {
+    "type": "International Conference",
+    "year": 2025,
+    "authors": "Ye-Lim Kim, In-Nea Wang and Junho Jeong",
+    "title": "Efficient Encrypted Data Retrieval Using Multiple Bloom Filters on Blockchain",
+    "venue": "The 26th International Symposium on Advanced Intelligent Systems (ISIS), 2025"
+  },
+  {
+    "type": "International Conference",
+    "year": 2025,
+    "authors": "JongHeon Baek, SunOh Yun, In-Nea Wang and Junho Jeong",
+    "title": "A Malware Detection Method Using Visualized API Call Sequences",
+    "venue": "The 26th International Symposium on Advanced Intelligent Systems (ISIS), 2025"
+  },
+  {
+    "type": "International Conference",
+    "year": 2025,
+    "authors": "Bongjun Kim, Yinghai Xu and Junho Jeong",
+    "title": "A study of style transfer-based fall behaviour detection in variable illumination environments",
+    "venue": "International Conference on Electronics, Information, and Communication (ICEIC), 2025"
+  },
+  {
+    "type": "International Conference",
+    "year": 2025,
+    "authors": "Danha Kim, Youngboo Kim and Junho Jeong",
+    "title": "A Study on Simulation for Evaluating Surveillance Camera Systems in Real Urban Environments",
+    "venue": "International Conference on Electronics, Information, and Communication (ICEIC), 2025"
+  },
+  {
+    "type": "Domestic Conference",
+    "year": 2025,
+    "authors": "이형석, 김예원, 왕인내, 정준호",
+    "title": "다중 센서 데이터 기반 K-Means 동적 임계값과 Isolation Forest를 활용한 스마트홈 생활 패턴 이상 탐지",
+    "venue": "한국지능시스템학회 추계학술대회, 2025"
+  },
+  {
+    "type": "Domestic Conference",
+    "year": 2025,
+    "authors": "백종헌, 김도엽, 이다희, 정준호",
+    "title": "업무 태그를 활용한 민원 처리부서 자동분류 방법에 대한 연구",
+    "venue": "한국지능시스템학회 추계학술대회, 2025"
+  },
+  {
+    "type": "Domestic Conference",
+    "year": 2025,
+    "authors": "서영해, 김봉준, 정준호",
+    "title": "단안 카메라에서 깊이 추정을 이용한 낙상 탐지 개선 연구",
+    "venue": "대한전자공학회, 2025"
+  },
+  {
+    "type": "Domestic Conference",
+    "year": 2025,
+    "authors": "이재웅, 박규현, 정준호, 이영숙",
+    "title": "웹 기반 생성형 AI 활용을 위한 캐릭터 동작 분류 연구: 스크롤 방식 2D 액션 슈팅 게임의 코어 메카닉 기반 인터랙션 이미지 생성을 중심으로",
+    "venue": "한국게임학회, 2025"
+  },
+  {
+    "type": "Domestic Conference",
+    "year": 2025,
+    "authors": "박규현, 김봉준, 이재웅, 정준호",
+    "title": "게임엔진 기반 CPTED 보행로 설계 및 시뮬레이션 연구: 조도 환경 중심 접근",
+    "venue": "한국지능시스템학회, 2025"
+  },
+  {
+    "type": "Domestic Conference",
+    "year": 2025,
+    "authors": "윤현석, 김봉준, 정준호",
+    "title": "객체 인식 기기에서의 프라이버시 보호를 위한 실시간 비식별화 기법",
+    "venue": "한국지능시스템학회, 2025"
+  }
+]

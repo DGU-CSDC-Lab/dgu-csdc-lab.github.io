@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSDC Lab</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
+  <link rel="preload" href="data/site.json" as="fetch" crossorigin>
+  <link rel="preload" href="data/professor.json" as="fetch" crossorigin>
+  <script async src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13"></script>
+  <script defer src="assets/js/site.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.9/dist/cdn.min.js"></script>
+</head>
+<body class="professor-page" x-data="lab" data-page="professor" data-sets="professor">
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <div id="site-header"></div>
+  <main id="main">
+    <noscript><p class="wrap status">이 사이트의 콘텐츠를 보려면 JavaScript를 활성화해 주세요.</p></noscript>
+    <p class="wrap status" x-show="loading" role="status">콘텐츠를 불러오는 중입니다.</p>
+    <p class="wrap status" x-cloak x-show="error" role="alert" x-text="error"></p>
+    <template x-if="site && page && !loading && !error">
+      <div><section class="page-banner"><div class="wrap">
+  <p class="eyebrow" x-text="site.shortName"></p>
+  <h1 x-text="page.title"></h1><p x-text="page.description"></p>
+</div></section>
+<section class="wrap section">
+  <article class="card profile" aria-labelledby="professor-name">
+    <figure class="profile-photo">
+      <img class="portrait" :src="image(records.professor.image)" @error="fallbackImage($event)" :alt="records.professor.image ? records.professor.name : ''" width="259" height="341">
+    </figure>
+    <div class="profile-identity">
+      <p class="eyebrow" x-text="records.professor.role"></p>
+      <h2 id="professor-name" x-text="records.professor.name"></h2>
+      <p class="profile-affiliation" x-text="site.affiliation"></p>
+      <dl class="profile-contacts">
+        <div x-show="records.professor.office">
+          <dt>Office</dt><dd x-text="records.professor.office"></dd>
+        </div>
+        <div x-show="records.professor.email">
+          <dt>Email</dt><dd><a :href="'mailto:' + records.professor.email" x-text="records.professor.email"></a></dd>
+        </div>
+        <div x-show="records.professor.phone">
+          <dt>Phone</dt><dd><a :href="'tel:' + records.professor.phone" x-text="records.professor.phone"></a></dd>
+        </div>
+      </dl>
+    </div>
+  </article>
+  <section class="card profile-bio" x-show="records.professor.bio">
+    <h2>Profile</h2>
+    <p x-text="records.professor.bio"></p>
+  </section>
+  <div class="detail-grid">
+    <section class="card"><h2>Education</h2>
+      <ul class="timeline"><template x-for="(item, index) in records.professor.education" :key="index"><li><span class="tag" x-text="item.period"></span><h3 x-text="item.title"></h3><p x-text="item.description"></p></li></template></ul>
+    </section>
+    <section class="card"><h2>Experience</h2>
+      <ul class="timeline"><template x-for="(item, index) in records.professor.experience" :key="index"><li><span class="tag" x-text="item.period"></span><h3 x-text="item.title"></h3><p x-text="item.description"></p></li></template></ul>
+    </section>
+  </div>
+  <section class="card interest mt-6"><h2>Research Interests</h2>
+    <ul class="flex flex-wrap gap-2 mt-4"><template x-for="area in records.professor.researchAreas" :key="area"><li class="tag" x-text="area"></li></template></ul>
+  </section>
+</section>
+      </div>
+    </template>
+  </main>
+  <div id="site-footer"></div>
+</body>
+</html>

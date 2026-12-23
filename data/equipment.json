@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Workstation PC",
+    "group": "Public Equipment",
+    "specs": {
+      "CPU": "Intel(R) Xeon(R) Gold 6226R CPU @ 2.90GHz",
+      "RAM": "128GB RAM",
+      "GPU": "NVIDIA RTX A6000 × 3",
+      "SSD": "SSD 1TB × 1",
+      "HDD": "HDD 2TB × 4"
+    }
+  },
+  {
+    "name": "File/Data Storage",
+    "group": "Public Equipment",
+    "specs": {
+      "Storage": "Synology 2Bay NAS 3.6 TB"
+    }
+  },
+  {
+    "name": "High-end PC 1",
+    "group": "Personal Equipment",
+    "specs": {
+      "CPU": "Intel i9-12900K",
+      "RAM": "32GB RAM",
+      "GPU": "RTX 4070Ti Super"
+    }
+  },
+  {
+    "name": "High-end PC 2",
+    "group": "Personal Equipment",
+    "specs": {
+      "CPU": "AMD RYZEN7 5800X",
+      "RAM": "32GB RAM",
+      "GPU": "RTX 3080Ti"
+    }
+  },
+  {
+    "name": "High-end PC 3",
+    "group": "Personal Equipment",
+    "specs": {
+      "CPU": "Intel i9-10850K",
+      "RAM": "64GB RAM",
+      "GPU": "RTX 3090"
+    }
+  },
+  {
+    "name": "High-end PC 4",
+    "group": "Personal Equipment",
+    "specs": {
+      "CPU": "Intel i7-11700K",
+      "RAM": "32GB RAM",
+      "GPU": "RTX 3080"
+    }
+  }
+]
