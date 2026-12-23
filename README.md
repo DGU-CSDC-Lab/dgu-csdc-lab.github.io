@@ -12,7 +12,7 @@ Department of Computer Science and Engineering
 ![University](https://img.shields.io/badge/University-Dongguk-142D4E?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Active-2E7D32?style=flat-square)
 
-[**Official Website**](WEBSITE_URL)
+[**Official Website**](https://dgu-csdc-lab.github.io/)
 
 </div>
 
@@ -23,21 +23,6 @@ Department of Computer Science and Engineering
 This repository contains the source code for the official website of the CSDC Laboratory at Dongguk University.
 
 The website serves as a platform for sharing our research activities, academic publications, laboratory members, ongoing projects, and latest news.
-
-## Website Preview
-
-<div align="center">
-  <a href="WEBSITE_URL">
-    <img src="./docs/website-preview.png"
-         alt="CSDC Laboratory Official Website"
-         width="100%">
-  </a>
-  <p>
-    <a href="WEBSITE_URL">
-      <strong>Visit Official Website ↗</strong>
-    </a>
-  </p>
-</div>
 
 ## Research Areas
 
